@@ -1,0 +1,6 @@
+{
+  "name": "Globle Explorer - เกมทายประเทศและภูมิศาสตร์โลก",
+  "description": "เกมทายประเทศปริศนาและทดสอบความรู้ภูมิศาสตร์โลก (Globle World Geography Mystery Quiz)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
